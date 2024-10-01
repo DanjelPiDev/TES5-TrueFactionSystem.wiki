@@ -9,7 +9,7 @@ The MCM menu allows players to manage faction-related keywords on their worn arm
 </p>
 
 ## Current Development (Goal of version 0.3.0)
-The objective of this feature is to allow the user to select a faction (including mod-added factions) and associate a custom keyword with it. For example, if a mod introduces a new faction, the user can choose that faction from a list. When the user selects the faction, the C++ code is triggered to expand the array and create a new custom keyword associated with the selected faction. The user can then add this keyword to a piece of armor, and by wearing that armor, the player becomes recognized as a member of the selected faction (through a disguise mechanic).
+The objective of this feature is to allow the user to select a faction (including mod-added factions) and associate a custom keyword with it. For example, if a mod introduces a new faction, the user can choose that faction from a list. When the user selects the faction, the C++ code is triggered to expand the array and create a new custom keyword associated with the selected faction. The user can then add this keyword to a piece of armor, and by wearing that armor, the player becomes recognized as a member of the selected faction (through the disguise mechanic).
 
 This system allows for dynamic interaction with both vanilla and modded factions, enabling the player to blend into different groups by equipping specific armors with faction-specific keywords.
 
