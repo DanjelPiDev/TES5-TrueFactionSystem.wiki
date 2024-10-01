@@ -1,5 +1,3 @@
-# MCM Menu
-
 The MCM menu allows players to manage faction-related keywords on their worn armor and view their current disguise values. The following options are available:
 
 - **Player Information**: View the player's current factions and disguise values.
