@@ -1,3 +1,5 @@
+## Currently only for the **development** branch
+
 The mod provides several native functions for other modders and developers to extend or customize the faction system. Below is a short description of each available function:
 
 ### Native Functions
