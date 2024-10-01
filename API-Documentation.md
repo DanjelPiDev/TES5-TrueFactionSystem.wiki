@@ -38,6 +38,12 @@ float GetDisguiseValueForFaction(RE::TESFaction *faction)
 ```
 **Description**: Retrieves the player's current disguise value for a specific faction
 
+#### `GetDisguiseBonusValueForFaction`
+```cpp
+float GetDisguiseBonusValueForFaction(RE::TESFaction *faction)
+```
+**Description**: Retrieves the player's current bonus disguise value for a specific faction
+
 #### `GetFactionEditorID`
 ```cpp
 RE::BSFixedString GetFactionEditorID(RE::TESFaction *faction)
