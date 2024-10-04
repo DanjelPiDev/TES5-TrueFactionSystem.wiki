@@ -56,8 +56,3 @@ General settings for the mod can be adjusted here, including the option to reset
 > Please be aware that the Faction window may take some time to load. Speed improvements for this function are planned for future updates. Additionally, selecting a faction may also take some time.
 
 ---
-
-### **Additional Features** (Planned for Future Updates)
-
-- **Armor Set Bonus**: Displays a list of the player's worn armor and their associated set bonuses when multiple armor pieces from the same faction are equipped.
-- **Enhanced Detection Logic**: The detection system now factors in nearby light sources and weather conditions, providing a more immersive experience when navigating the world in disguise.
