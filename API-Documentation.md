@@ -51,3 +51,15 @@ float GetDisguiseBonusValueForFaction(RE::TESFaction *faction)
 RE::BSFixedString GetFactionEditorID(RE::TESFaction *faction)
 ```
 **Description**: Returns the editor ID of a faction.
+
+#### `HandleAddFactionFromMCM`
+```cpp
+RE::BGSKeyword* HandleAddFactionFromMCM(RE::TESFaction* faction)
+```
+**Description**: Adds a faction to the disguise system and assigns a predefined keyword to the faction from the MCM menu. The function returns the assigned keyword if successful.
+
+#### `GetAllFactions`
+```cpp
+std::vector<RE::TESFaction*> GetAllFactions()
+```
+**Description**: Returns a vector containing all factions in the game. This function is used to populate the list of available factions.
