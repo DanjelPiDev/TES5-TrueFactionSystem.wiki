@@ -1,13 +1,3 @@
-<p align="center">
-    <img src="https://github.com/user-attachments/assets/861691d6-47ad-4a2f-a27b-b83c1f536e04" width="400" />
-    <img src="https://github.com/user-attachments/assets/896573c5-5c66-496d-810c-0e951ea162c3" width="400" />
-    <img src="https://github.com/user-attachments/assets/00b17be1-7bcb-4412-9e74-6810b8f4ceb5" width="400" />
-    <img src="https://github.com/user-attachments/assets/5cdb6c90-ca45-4cb8-b65f-ad82ff5a3049" width="400" />
-    <img src="https://github.com/user-attachments/assets/96f24a66-600d-448b-a49c-3f9f6e682bea" width="400" />
-    <img src="https://github.com/user-attachments/assets/fdab4559-a993-4692-b9ec-cf945ef02363" width="400" />
-</p>
-
-
 ### 1. **Player Information**
 
 The Player Information section shows all the factions the player is currently in, along with their disguise values. This allows players to monitor the disguise bonuses and penalties associated with each faction.
@@ -15,6 +5,10 @@ The Player Information section shows all the factions the player is currently in
 - **Faction List**: Displays the faction names and Form IDs that the player is a part of.
 - **Disguise Values**: Shows the player's disguise effectiveness (base value and any bonus).
   
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/861691d6-47ad-4a2f-a27b-b83c1f536e04" width="400" />
+</p>
+
 ---
 
 ### 2. **Armor-Keyword Setting**
@@ -25,6 +19,11 @@ In the Armor-Keyword Setting section, the player can view and assign keywords to
 - **Selected Armor Keywords**: Lists the keywords associated with the currently selected armor.
 - **Add/Remove Keyword**: Players can add or remove keywords to/from the selected armor.
 
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/896573c5-5c66-496d-810c-0e951ea162c3" width="400" />
+    <img src="https://github.com/user-attachments/assets/00b17be1-7bcb-4412-9e74-6810b8f4ceb5" width="400" />
+</p>
+
 ---
 
 ### 3. **Assign Factions as Disguise**
@@ -33,7 +32,12 @@ This section allows players to select and assign factions that will be recognize
 
 - **Selected Faction**: Displays the currently selected faction for disguise assignment.
 - **Available Factions**: Lists all available factions that can be assigned as disguises.
-  
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/5cdb6c90-ca45-4cb8-b65f-ad82ff5a3049" width="400" />
+    <img src="https://github.com/user-attachments/assets/96f24a66-600d-448b-a49c-3f9f6e682bea" width="400" />
+</p>
+
 ---
 
 ### 4. **Disguise Faction Overview**
@@ -42,6 +46,10 @@ The Disguise Faction Overview gives a summary of all the assigned faction-keywor
 
 - **Disguise Keyword Assignments**: Shows the factions and their corresponding keywords that are currently assigned.
 - **Remove Assignments**: Players can remove selected keyword-faction assignments from this section.
+
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/fdab4559-a993-4692-b9ec-cf945ef02363" width="400" />
+</p>
 
 ---
 
